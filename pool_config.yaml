@@ -1,0 +1,12 @@
+# Agent Pool Size Configuration
+# Configure the maximum number of concurrent worker agents for each pool type
+
+pools:
+  search:
+    max_pool_size: 40     # SearchAgent pool size
+  browser:
+    max_pool_size: 5      # WebSurfer pool size
+  # code:  # No longer needed - CodeAgent now directly connects to code_exec MCP (no worker pool)
+  #   max_pool_size: 2
+  # filesystem:  
+  #   max_pool_size: 2

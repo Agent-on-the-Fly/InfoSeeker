@@ -1,0 +1,51 @@
+# ── Agent Framework ──────────────────────────────────────────────
+autogen-agentchat>=0.5.7
+autogen-core>=0.5.7
+autogen-ext>=0.5.7
+langchain>=1.0.0
+langchain-openai>=1.0.0
+langchain-anthropic>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-mcp-adapters>=0.1.0
+langgraph>=1.0.0
+openai>=2.0.0
+
+# ── MCP Protocol ────────────────────────────────────────────────
+mcp>=1.20.0
+fastmcp>=2.0.0
+
+# ── Filesystem Tools MCP Server ─────────────────────────────────
+opencv-python>=4.12.0
+ffmpeg-python>=0.2.0
+yt-dlp>=2025.0.0
+pillow>=12.0.0
+scenedetect>=0.6.0
+assemblyai>=0.48.0
+openpyxl>=3.1.0
+python-pptx>=1.0.0
+PyPDF2>=3.0.0
+docx2markdown>=0.1.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# ── Backend (Database) ──────────────────────────────────────────
+sqlmodel>=0.0.27
+alembic>=1.17.0
+
+# ── Infrastructure & Utilities ──────────────────────────────────
+pydantic>=2.11.0
+pydantic-settings>=2.11.0
+PyYAML>=6.0.0
+python-dotenv>=1.1.0
+httpx>=0.28.0
+requests>=2.31.0
+anyio>=4.0.0
+nest-asyncio>=1.6.0
+loguru>=0.7.0
+retry>=0.9.0
+psutil>=5.9.0
+xmltodict>=0.13.0
+
+# ── Docker & Playwright (required by browser module imports) ────
+docker>=7.0.0
+playwright>=1.57.0

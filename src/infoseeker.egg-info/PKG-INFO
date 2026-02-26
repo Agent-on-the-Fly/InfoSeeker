@@ -1,0 +1,494 @@
+Metadata-Version: 2.4
+Name: infoseeker
+Version: 0.1.2
+Summary: Agent-to-Agent hierarchical multi-agent system for parallel task execution
+Author-email: infoseeker <infoseeker@example.com>
+License: MIT
+Keywords: ai,agents,multi-agent,mcp,langchain,autogen,parallel-execution
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: Authlib==1.6.5
+Requires-Dist: Crawl4AI==0.7.8
+Requires-Dist: Jinja2==3.1.6
+Requires-Dist: Mako==1.3.10
+Requires-Dist: MarkupSafe==3.0.3
+Requires-Dist: PyJWT==2.10.1
+Requires-Dist: PyPDF2==3.0.1
+Requires-Dist: PyPika==0.48.9
+Requires-Dist: PyYAML==6.0.3
+Requires-Dist: Pygments==2.19.2
+Requires-Dist: SQLAlchemy==2.0.44
+Requires-Dist: SpeechRecognition==3.14.3
+Requires-Dist: Werkzeug==3.1.1
+Requires-Dist: aioconsole==0.8.2
+Requires-Dist: aiofiles==25.1.0
+Requires-Dist: aiohappyeyeballs==2.6.1
+Requires-Dist: aiohttp==3.13.1
+Requires-Dist: aiosignal==1.4.0
+Requires-Dist: aiosqlite==0.22.0
+Requires-Dist: alembic==1.17.0
+Requires-Dist: alphashape==1.3.1
+Requires-Dist: annotated-doc==0.0.3
+Requires-Dist: annotated-types==0.7.0
+Requires-Dist: anthropic==0.51.0
+Requires-Dist: anyio==4.9.0
+Requires-Dist: appnope==0.1.4
+Requires-Dist: assemblyai==0.48.2
+Requires-Dist: asttokens==3.0.0
+Requires-Dist: asyncio-atexit==1.0.1
+Requires-Dist: attrs==25.4.0
+Requires-Dist: audioop-lts==0.2.2
+Requires-Dist: autogen-agentchat==0.5.7
+Requires-Dist: autogen-core==0.5.7
+Requires-Dist: autogen-ext==0.5.7
+Requires-Dist: azure-ai-documentintelligence==1.0.2
+Requires-Dist: azure-core==1.36.0
+Requires-Dist: azure-identity==1.25.1
+Requires-Dist: backoff==2.2.1
+Requires-Dist: bcrypt==5.0.0
+Requires-Dist: beartype==0.22.4
+Requires-Dist: beautifulsoup4==4.14.2
+Requires-Dist: brotli==1.2.0
+Requires-Dist: build==1.3.0
+Requires-Dist: cachetools==5.5.2
+Requires-Dist: certifi==2025.10.5
+Requires-Dist: cffi==2.0.0
+Requires-Dist: chardet==5.2.0
+Requires-Dist: charset-normalizer==3.4.2
+Requires-Dist: chromadb==1.2.2
+Requires-Dist: chunkr-ai==0.3.7
+Requires-Dist: click-log==0.4.0
+Requires-Dist: click==8.2.1
+Requires-Dist: cobble==0.1.4
+Requires-Dist: coloredlogs==15.0.1
+Requires-Dist: comm==0.2.3
+Requires-Dist: contourpy==1.3.3
+Requires-Dist: cryptography==46.0.3
+Requires-Dist: cssselect==1.3.0
+Requires-Dist: cssutils==2.11.1
+Requires-Dist: currency-symbols==2.0.4
+Requires-Dist: cycler==0.12.1
+Requires-Dist: cyclopts==4.0.0
+Requires-Dist: datasets==4.4.1
+Requires-Dist: dateparser==1.2.2
+Requires-Dist: debugpy==1.8.17
+Requires-Dist: decorator==5.2.1
+Requires-Dist: defusedxml==0.7.1
+Requires-Dist: dill==0.4.0
+Requires-Dist: diskcache==5.6.3
+Requires-Dist: distro==1.9.0
+Requires-Dist: dnspython==2.8.0
+Requires-Dist: docker==7.1.0
+Requires-Dist: docstring_parser==0.17.0
+Requires-Dist: docutils==0.22.2
+Requires-Dist: docx2markdown==0.1.1
+Requires-Dist: dotenv==0.9.9
+Requires-Dist: durationpy==0.10
+Requires-Dist: email-validator==2.3.0
+Requires-Dist: et_xmlfile==2.0.0
+Requires-Dist: exceptiongroup==1.3.0
+Requires-Dist: executing==2.2.1
+Requires-Dist: fake-http-header==0.3.5
+Requires-Dist: fake-useragent==2.2.0
+Requires-Dist: fastapi-cli==0.0.14
+Requires-Dist: fastapi-cloud-cli==0.3.1
+Requires-Dist: fastapi==0.120.1
+Requires-Dist: fastmcp==2.13.0.1
+Requires-Dist: fastuuid==0.14.0
+Requires-Dist: ffmpeg-python==0.2.0
+Requires-Dist: ffmpeg_downloader==0.4.1
+Requires-Dist: filelock==3.20.0
+Requires-Dist: flatbuffers==25.9.23
+Requires-Dist: fonttools==4.61.0
+Requires-Dist: frozenlist==1.8.0
+Requires-Dist: fsspec==2025.9.0
+Requires-Dist: future==1.0.0
+Requires-Dist: google-auth==2.40.1
+Requires-Dist: google-genai==1.14.0
+Requires-Dist: googleapis-common-protos==1.71.0
+Requires-Dist: greenlet==3.2.4
+Requires-Dist: grpcio==1.67.1
+Requires-Dist: h11==0.16.0
+Requires-Dist: h2==4.3.0
+Requires-Dist: hf-xet==1.2.0
+Requires-Dist: hpack==4.1.0
+Requires-Dist: html2text==2025.4.15
+Requires-Dist: httpcore==1.0.9
+Requires-Dist: httptools==0.7.1
+Requires-Dist: httpx-sse==0.4.0
+Requires-Dist: httpx==0.28.1
+Requires-Dist: huggingface-hub==1.0.0
+Requires-Dist: humanfriendly==10.0
+Requires-Dist: humanize==4.14.0
+Requires-Dist: hyperframe==6.1.0
+Requires-Dist: idna==3.10
+Requires-Dist: importlib_metadata==8.7.0
+Requires-Dist: importlib_resources==6.5.2
+Requires-Dist: ipykernel==7.1.0
+Requires-Dist: ipython==9.6.0
+Requires-Dist: ipython_pygments_lexers==1.1.1
+Requires-Dist: isodate==0.7.2
+Requires-Dist: jaraco.classes==3.4.0
+Requires-Dist: jaraco.context==6.0.1
+Requires-Dist: jaraco.functools==4.3.0
+Requires-Dist: jedi==0.19.2
+Requires-Dist: jiter==0.12.0
+Requires-Dist: joblib==1.5.3
+Requires-Dist: jsonpatch==1.33
+Requires-Dist: jsonpointer==3.0.0
+Requires-Dist: jsonref==1.1.0
+Requires-Dist: jsonschema-path==0.3.4
+Requires-Dist: jsonschema-specifications==2023.7.1
+Requires-Dist: jsonschema==4.25.0
+Requires-Dist: jupyter_client==8.6.3
+Requires-Dist: jupyter_core==5.9.1
+Requires-Dist: keyring==25.6.0
+Requires-Dist: kiwisolver==1.4.9
+Requires-Dist: kubernetes==34.1.0
+Requires-Dist: langchain-core==1.0.1
+Requires-Dist: langchain-mcp-adapters==0.1.11
+Requires-Dist: langchain-openai==1.0.1
+Requires-Dist: langchain==1.0.2
+Requires-Dist: langgraph-checkpoint==3.0.0
+Requires-Dist: langgraph-prebuilt==1.0.1
+Requires-Dist: langgraph-sdk==0.2.9
+Requires-Dist: langgraph==1.0.1
+Requires-Dist: langsmith==0.4.38
+Requires-Dist: lark==1.3.1
+Requires-Dist: lazy-object-proxy==1.12.0
+Requires-Dist: litellm==1.80.10
+Requires-Dist: loguru==0.7.3
+Requires-Dist: lxml==5.4.0
+Requires-Dist: magentic_ui==0.1.5
+Requires-Dist: magika==0.6.2
+Requires-Dist: mammoth==1.10.0
+Requires-Dist: markdown-it-py==4.0.0
+Requires-Dist: markdownify==1.2.0
+Requires-Dist: markitdown==0.1.3
+Requires-Dist: matplotlib-inline==0.2.1
+Requires-Dist: matplotlib==3.10.8
+Requires-Dist: mcp==1.20.0
+Requires-Dist: mdurl==0.1.2
+Requires-Dist: mmh3==5.2.0
+Requires-Dist: more-itertools==10.8.0
+Requires-Dist: mpmath==1.3.0
+Requires-Dist: msal-extensions==1.3.1
+Requires-Dist: msal==1.34.0
+Requires-Dist: multidict==6.7.0
+Requires-Dist: multiprocess==0.70.18
+Requires-Dist: nest_asyncio==1.6.0
+Requires-Dist: networkx==3.6.1
+Requires-Dist: nltk==3.9.2
+Requires-Dist: numpy==2.2.5
+Requires-Dist: oauthlib==3.3.1
+Requires-Dist: olefile==0.47
+Requires-Dist: onnxruntime==1.23.2
+Requires-Dist: openai==2.13.0
+Requires-Dist: openapi-core==0.19.5
+Requires-Dist: openapi-pydantic==0.5.1
+Requires-Dist: openapi-schema-validator==0.6.3
+Requires-Dist: openapi-spec-validator==0.7.2
+Requires-Dist: opencv-python==4.12.0.88
+Requires-Dist: openpyxl==3.1.5
+Requires-Dist: opentelemetry-api==1.38.0
+Requires-Dist: opentelemetry-exporter-otlp-proto-common==1.38.0
+Requires-Dist: opentelemetry-exporter-otlp-proto-grpc==1.38.0
+Requires-Dist: opentelemetry-proto==1.38.0
+Requires-Dist: opentelemetry-sdk==1.38.0
+Requires-Dist: opentelemetry-semantic-conventions==0.59b0
+Requires-Dist: orjson==3.11.4
+Requires-Dist: ormsgpack==1.11.0
+Requires-Dist: overrides==7.7.0
+Requires-Dist: packaging==25.0
+Requires-Dist: pandarallel==1.6.5
+Requires-Dist: pandas==2.2.3
+Requires-Dist: parse==1.20.2
+Requires-Dist: parso==0.8.5
+Requires-Dist: patchright==1.56.0
+Requires-Dist: pathable==0.4.4
+Requires-Dist: pathvalidate==3.3.1
+Requires-Dist: pdf2image==1.17.0
+Requires-Dist: pdfminer.six==20250506
+Requires-Dist: pexpect==4.9.0
+Requires-Dist: pickleshare==0.7.5
+Requires-Dist: pillow==12.0.0
+Requires-Dist: pip==25.2
+Requires-Dist: platformdirs==4.5.0
+Requires-Dist: playwright==1.57.0
+Requires-Dist: posthog==5.4.0
+Requires-Dist: prompt_toolkit==3.0.52
+Requires-Dist: propcache==0.4.1
+Requires-Dist: protobuf==5.29.5
+Requires-Dist: psutil==7.1.1
+Requires-Dist: psycopg==3.2.12
+Requires-Dist: ptyprocess==0.7.0
+Requires-Dist: pure_eval==0.2.3
+Requires-Dist: py-key-value-aio==0.2.8
+Requires-Dist: py-key-value-shared==0.2.8
+Requires-Dist: py==1.11.0
+Requires-Dist: pyOpenSSL==25.3.0
+Requires-Dist: pyarrow==22.0.0
+Requires-Dist: pyasn1==0.6.1
+Requires-Dist: pyasn1_modules==0.4.2
+Requires-Dist: pybase64==1.4.2
+Requires-Dist: pycparser==2.23
+Requires-Dist: pydantic-settings==2.11.0
+Requires-Dist: pydantic==2.11.4
+Requires-Dist: pydantic_core==2.33.2
+Requires-Dist: pydub==0.25.1
+Requires-Dist: pyee==13.0.0
+Requires-Dist: pyparsing==3.2.5
+Requires-Dist: pyperclip==1.11.0
+Requires-Dist: pyproject_hooks==1.2.0
+Requires-Dist: python-dateutil==2.9.0.post0
+Requires-Dist: python-docx==1.2.0
+Requires-Dist: python-dotenv==1.1.0
+Requires-Dist: python-multipart==0.0.20
+Requires-Dist: python-pptx==1.0.2
+Requires-Dist: pytz==2025.2
+Requires-Dist: pyzmq==27.1.0
+Requires-Dist: rank-bm25==0.2.2
+Requires-Dist: referencing==0.36.2
+Requires-Dist: regex==2025.10.23
+Requires-Dist: requests-file==3.0.1
+Requires-Dist: requests-oauthlib==2.0.0
+Requires-Dist: requests-toolbelt==1.0.0
+Requires-Dist: requests==2.32.3
+Requires-Dist: retry==0.9.2
+Requires-Dist: rfc3339-validator==0.1.4
+Requires-Dist: rich-rst==1.3.2
+Requires-Dist: rich-toolkit==0.15.1
+Requires-Dist: rich==14.2.0
+Requires-Dist: rignore==0.7.1
+Requires-Dist: rpds-py==0.28.0
+Requires-Dist: rsa==4.9.1
+Requires-Dist: rtree==1.4.1
+Requires-Dist: scenedetect==0.6.7.1
+Requires-Dist: scipy==1.16.3
+Requires-Dist: sentry-sdk==2.42.1
+Requires-Dist: setuptools==78.1.1
+Requires-Dist: shapely==2.1.2
+Requires-Dist: shellingham==1.5.4
+Requires-Dist: six==1.17.0
+Requires-Dist: sniffio==1.3.1
+Requires-Dist: snowballstemmer==2.2.0
+Requires-Dist: soupsieve==2.8
+Requires-Dist: sqlmodel==0.0.27
+Requires-Dist: sse-starlette==3.0.2
+Requires-Dist: stack_data==0.6.3
+Requires-Dist: standard-aifc==3.13.0
+Requires-Dist: standard-chunk==3.13.0
+Requires-Dist: starlette==0.48.0
+Requires-Dist: sympy==1.14.0
+Requires-Dist: tabulate==0.9.0
+Requires-Dist: tenacity==9.1.2
+Requires-Dist: tf-playwright-stealth==1.2.0
+Requires-Dist: tiktoken==0.12.0
+Requires-Dist: tldextract==5.3.0
+Requires-Dist: tokenizers==0.22.1
+Requires-Dist: tornado==6.5.2
+Requires-Dist: tqdm==4.67.1
+Requires-Dist: traitlets==5.14.3
+Requires-Dist: trimesh==4.10.1
+Requires-Dist: typer-slim==0.20.0
+Requires-Dist: typer==0.20.0
+Requires-Dist: typing-inspection==0.4.0
+Requires-Dist: typing_extensions==4.13.2
+Requires-Dist: tzdata==2025.2
+Requires-Dist: tzlocal==5.3.1
+Requires-Dist: urllib3==2.4.0
+Requires-Dist: uvicorn==0.38.0
+Requires-Dist: uvloop==0.22.1
+Requires-Dist: volcengine-python-sdk==4.0.41
+Requires-Dist: watchfiles==1.1.1
+Requires-Dist: wcwidth==0.2.14
+Requires-Dist: webcolors==25.10.0
+Requires-Dist: websocket-client==1.9.0
+Requires-Dist: websockets==15.0.1
+Requires-Dist: wheel==0.45.1
+Requires-Dist: xlrd==2.0.2
+Requires-Dist: xls2xlsx==0.2.0
+Requires-Dist: xlsxwriter==3.2.9
+Requires-Dist: xmltodict==1.0.2
+Requires-Dist: xxhash==3.6.0
+Requires-Dist: yarl==1.22.0
+Requires-Dist: youtube-transcript-api==1.0.3
+Requires-Dist: yt-dlp==2025.12.8
+Requires-Dist: zipp==3.23.0
+Requires-Dist: zstandard==0.25.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.21.0; extra == "dev"
+Requires-Dist: black>=23.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+Requires-Dist: mypy>=1.0.0; extra == "dev"
+
+# A2A Tree Framework
+
+**Agent-to-Agent hierarchical multi-agent system for parallel task execution**
+
+![Framework Architecture](figures/framework.png)
+
+## Overview
+
+The A2A Tree Framework is a three-layer hierarchical system that decomposes complex queries into parallel subtasks executed by specialized agents:
+
+- **Layer 1 (Host Agent)**: Top-level orchestrator using LangChain
+- **Layer 2 (Manager Agents)**: Task decomposition and worker coordination  
+- **Layer 3 (Worker Pools)**: Parallel execution via MCP servers
+
+### Key Features
+
+- 🚀 **Massive Parallelization**: Up to 40 concurrent search workers
+- 🏗️ **Hierarchical Architecture**: Host → Managers → Workers
+- 🔧 **MCP Integration**: Process isolation via Model Context Protocol
+- 🎯 **Specialized Workers**: Search, Browser, Code, Filesystem, Media
+- 🛡️ **Fault Tolerant**: Graceful degradation and retry logic
+
+### Architecture
+
+```
+User Query → Host Agent → Manager Hub → [Search|Browser|Code|File] Managers → Worker Pools → Specialized Agents
+```
+
+| Component | Pool Size | Technology | Use Cases |
+|-----------|-----------|------------|-----------|
+| **SearchManager** | 40 workers | LangChain + Firecrawl | Web search, research, information gathering |
+| **BrowserManager** | 5 workers | Autogen + Playwright | Web navigation, form filling, price checking |
+| **CodeManager** | 1 workers | Autogen + Docker | Code generation, execution, debugging |
+| **FilesystemManager** | 1 workers | Autogen + Local FS | File search, directory navigation, file reading |
+
+
+## Setup Guide
+
+## 1. Clone the Repository
+
+git clone https://github.com/nj19257/a2a_tree_framework.git nodes  
+cd nodes
+
+## 2. Set Environment Variables
+
+Set your API keys as environment variables (replace the empty strings with your actual keys).
+
+macOS / Linux (bash/zsh):
+
+export OPENAI_API_KEY=""  
+export FIRECRAWL_API_KEY=""
+
+Windows (PowerShell):
+
+$Env:OPENAI_API_KEY = ""  
+$Env:FIRECRAWL_API_KEY = ""
+
+Make sure you keep these keys secret and never commit them to version control.
+
+## 3. Install Python Dependencies
+
+conda create -n infoseeker_env python=3.13
+conda activate infoseeker_env
+pip install -r requirements.txt
+
+## 4. Build the Firecrawl MCP Server
+
+cd src/infoseeker/mcp_servers/firecrawl-mcp-server  
+npm install  
+npm run build
+
+You're now ready to use the framework with the Firecrawl MCP server built and dependencies installed.
+
+## Quick Start
+
+```python
+from infoseeker.backend.host_agent_factory import create_host_agent
+from infoseeker.infoseeker_config import InfoSeekerConfig
+
+# Create configuration
+config = InfoSeekerConfig(run_without_docker=True, browser_local=True)
+
+# Create host agent with all managers
+host_agent = await create_host_agent(config=config, paths=run_paths)
+
+# Execute query with parallel agent coordination
+result = await host_agent.run("Research top 5 AI frameworks and create comparison table")
+
+# Or stream real-time updates
+async for chunk in host_agent.stream("Complex multi-step query..."):
+    print(chunk)
+```
+
+## Communication Flow
+
+1. **User** submits query to **Host Agent**
+2. **Host Agent** analyzes and calls `execute_parallel()` on **Manager Hub**
+3. **Manager Hub** routes to appropriate **Manager Agents** (Search, Browser, etc.)
+4. **Managers** decompose tasks and call `execute_subtasks()` on **Worker Pools**  
+5. **Worker Pools** allocate workers and execute in parallel via `asyncio.gather()`
+6. **Results** flow back up the hierarchy and synthesized into final response
+
+## Technology Stack
+
+- **Orchestration**: LangChain (Host Agent + Managers)
+- **Specialized Workers**: Autogen (Browser, Code, File, Media)
+- **Communication**: Model Context Protocol (MCP)
+- **Parallelization**: FastMCP + asyncio.gather
+- **External Services**: Firecrawl (search), Playwright (browser), Docker (code)
+
+## Project Structure
+
+```
+a2a_tree/
+├── src/infoseeker/                    # Core framework code
+│   ├── agents/                         # Agent implementations
+│   │   ├── host_agent.py              # Layer 1: Host Agent (LangChain)
+│   │   ├── search_manager_agent.py     # Layer 2: Search Manager
+│   │   ├── browser_manager_agent.py    # Layer 2: Browser Manager
+│   │   ├── code_manager_agent.py       # Layer 2: Code Manager
+│   │   ├── filesystem_manager_agent.py # Layer 2: Filesystem Manager
+│   │   ├
+│   │   ├── search_agent.py             # Worker: Search Agent (LangChain)
+│   │   ├── _coder.py                   # Worker: Coder Agent (Autogen)
+│   │   ├── media_agent.py              # Worker: Media Agent (Autogen)
+│   │   ├── web_surfer/                 # Worker: Web Surfer (Autogen)
+│   │   └── file_surfer/                # Worker: File Surfer (Autogen)
+│   ├── mcp_servers/                    # MCP Server implementations
+│   │   ├── manager_hub_parallel.py     # ManagerHub MCP Server
+│   │   ├── search_worker_pool.py       # Search Worker Pool MCP
+│   │   ├── browser_worker_pool.py      # Browser Worker Pool MCP
+│   │   ├── code_worker_pool.py         # Code Worker Pool MCP
+│   │   ├── filesystem_worker_pool.py   # Filesystem Worker Pool MCP
+│   │   ├
+│   │   └── firecrawl-mcp-server/       # Firecrawl MCP Server (Node.js)
+│   ├── backend/                        # Backend services
+│   │   ├── host_agent_factory.py       # Factory for creating Host Agent
+│   │   └── web/                        # FastAPI web service
+│   ├── config/                         # Configuration system
+│   │   ├── pools.py                    # Pool size configuration
+│   │   └── models.py                   # Model configurations
+│   └── tools/                          # External tool integrations
+├── pool_config.yaml                    # Pool size settings
+├── requirements.txt                    # Python dependencies
+├── figures/                            # Documentation images
+│   └── framework.png                   # Architecture diagram
+├── doc/                                # Documentation and examples
+│   └── host_agent_factory_test.ipynb   # Usage examples
+└── docker/                             # Docker configurations
+    ├── build-all.sh                    # Build script
+    ├── infoseeker-python-env/         # Python environment
+    └── infoseeker-browser-docker/     # Browser automation environment
+```
+
+## Documentation
+
+- **[System Architecture](a2a-tree_system_overview.md)**: Detailed technical documentation
+- **[Configuration Guide](A2A_tree_CONFIGURATION_DETAILS.md)**: System prompts and settings
+- **[Examples](doc/host_agent_factory_test.ipynb)**: Jupyter notebook with usage examples
