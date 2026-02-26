@@ -5,7 +5,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/nj19257/a2a_tree_framework?style=flat-square&color=yellow)](https://github.com/nj19257/a2a_tree_framework/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.13+-blue?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![arXiv](https://img.shields.io/badge/arXiv-2412.xxxxx-b31b1b.svg?style=flat-square)](https://arxiv.org/abs/2412.xxxxx)
+[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg?style=flat-square)](paper/infoseeker.pdf)
 
 </div>
 
@@ -204,8 +204,7 @@ If you find the InfoSeeker Framework useful in your research or projects, please
 ```bibtex
 @article{hw2024infoseeker,
   title={InfoSeeker: A Scalable Hierarchical Parallel Agent Framework for Web Information Seeking},
-  author={Ka Yiu Lee*, Yuxuan Huang*, Zhiyuan He*, Huichi Zhou*, Kun Shao, Meng Fang and Jun Wang},
-  journal={arXiv preprint arXiv:2412.xxxxx},
+  author={Ka Yiu Lee, Yuxuan Huang, Zhiyuan He, Huichi Zhou, Meng Fang, Kun Shao and Jun Wang},
   year={2025}
 }
 ```
